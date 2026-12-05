@@ -1,0 +1,6 @@
+{
+  "name": "Tuktukpedrolisbon — Lisbon Premium Private Tours",
+  "description": "Passeios privados de TukTuk elétrico em Lisboa com guia local certificado (RNAAT 67/2026). Alfama, Mouraria e Graça até 6 pessoas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
